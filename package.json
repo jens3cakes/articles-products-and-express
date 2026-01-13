@@ -21,6 +21,6 @@
   },
   "homepage": "https://github.com/jens3cakes/articles-products-and-express#readme",
   "dependencies": {
-    "express": "^4.16.4"
+    "express": "^4.22.1"
   }
 }
